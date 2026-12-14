@@ -1,6 +1,7 @@
 # Multi-agent content pipeline: search results → research → article
 
-[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/YOUR_USERNAME/YOUR_REPO/blob/main/content_pipeline.ipynb)
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)]
+(https://colab.research.google.com/github/agrivera89/ai-content-pipeline/blob/main/content_pipeline.ipynb)
 
 A Google Colab notebook that turns one search query (for example `speakeasy melbourne`) into a researched, publish-ready article in your publication's voice. It looks at what already ranks on Google, works out what the sources agree on, what only one source covers and what's off-topic, then plans, writes, edits and packages the article. **A human approves the plan before anything is written.**
 
