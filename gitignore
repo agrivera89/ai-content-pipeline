@@ -1,0 +1,9 @@
+# Run outputs and local data (the notebook writes these to Google Drive in Colab, or here when run locally)
+content_pipeline/
+*.sqlite
+# Secrets
+.env
+*.key
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
